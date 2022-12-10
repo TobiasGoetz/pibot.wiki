@@ -1,1 +1,2 @@
-* countdown
+- [x] countdown
+- [ ] set command channel command

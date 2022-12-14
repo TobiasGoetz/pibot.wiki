@@ -1,2 +1,4 @@
 - [x] countdown
 - [ ] set command channel command
+- [ ] raffle
+- [ ] random select from reacts

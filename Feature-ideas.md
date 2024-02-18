@@ -3,3 +3,4 @@
 - [ ] raffle
 - [ ] random select from reacts
 - [ ] remove item from queue command
+- [ ] translation (automatic, reaction, role based)

@@ -4,3 +4,6 @@
 - [ ] random select from reacts
 - [ ] remove item from queue command
 - [ ] translation (automatic, reaction, role based)
+- [ ] dockerize the bot
+- [ ] proper CI/CD
+- [ ] WOS SVS registering via dialog

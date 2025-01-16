@@ -7,3 +7,4 @@
 - [ ] dockerize the bot
 - [ ] proper CI/CD
 - [ ] WOS SVS registering via dialog
+- [ ] TLDR feature that summarizes missed messages
